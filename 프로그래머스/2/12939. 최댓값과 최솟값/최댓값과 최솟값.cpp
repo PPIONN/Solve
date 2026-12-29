@@ -12,7 +12,7 @@ string solution(string s) {
     while (ss >> n)
         nums.push_back(n);
     
-    int mn = *min_element(nums.begin(), nums.end());
+    int mn = *min_element(nums.begin(), nums.end());//te
     int mx = *max_element(nums.begin(), nums.end());
     
     return to_string(mn) + " " + to_string(mx);
